@@ -1,0 +1,4 @@
+#!/usr/bin/env php
+<?php
+// Minimal artisan stub - real artisan will be installed by composer (vendor/bin)
+echo "After running 'composer install' you'll have the full artisan CLI.\n";

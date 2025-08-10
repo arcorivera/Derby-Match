@@ -1,0 +1,1 @@
+Derby Manager - Laravel 11 scaffold\n\nFollow README in package to install.
